@@ -1,0 +1,234 @@
+{
+	"info": {
+		"_postman_id": "1909cfef-531e-4b4c-835f-48f96842d964",
+		"name": "CMS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41268103"
+	},
+	"item": [
+		{
+			"name": "Create-post",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY3Y2E2Mzc5ZDgwMzE3Nzc1NWY1OTQzZiIsInJvbGUiOiJlZGl0b3IiLCJpYXQiOjE3NDEzMTcwNzEsImV4cCI6MTc0MTQwMzQ3MX0.YgGRcCZwj-icghg85fojit8QuzLZyoqVCMibt9pkYN4",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "My second Post",
+							"type": "text"
+						},
+						{
+							"key": "content",
+							"value": "This is a test post.",
+							"type": "text"
+						},
+						{
+							"key": "image",
+							"type": "file",
+							"src": "postman-cloud:///1effa837-43cb-44d0-8826-4ae157cbb329"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/posts",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"posts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "post-updated",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY3Y2E2Mzc5ZDgwMzE3Nzc1NWY1OTQzZiIsInJvbGUiOiJlZGl0b3IiLCJpYXQiOjE3NDEzMTcwNzEsImV4cCI6MTc0MTQwMzQ3MX0.YgGRcCZwj-icghg85fojit8QuzLZyoqVCMibt9pkYN4",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"title\": \"Updated Title\",\r\n    \"content\": \"Updated content\",\r\n    \"imageUrl\": \"existing_image_url\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/posts/67ca6467d803177755f59442",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"posts",
+						"67ca6467d803177755f59442"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete-post",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY3Y2E5NmI3OGM1YjJlYzdkYTlhNzk5NCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc0MTMzMDE3MCwiZXhwIjoxNzQxNDE2NTcwfQ.Ibj2y6lx8H9hVoRZb9rg-IWdvOcJc3UgRtnaTFLyEqk",
+						"type": "text"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"title\": \"Updated Title\",\r\n    \"content\": \"Updated content\",\r\n    \"imageUrl\": \"existing_image_url\"\r\n}"
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/posts/67c9365768bd376bc8429e30",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"posts",
+						"67c9365768bd376bc8429e30"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "for all post",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/posts",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"posts"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "for single post",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/posts/67c9365768bd376bc8429e30",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"posts",
+						"67c9365768bd376bc8429e30"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "sign-up",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"deepak\",\r\n    \"email\": \"deepak@gmail.com\",\r\n    \"password\": \"password12345\",\r\n    \"role\": \"editor\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"deepak@gmail.com\",\r\n    \"password\": \"password12345\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
